@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#FAF8F6"/>
+  <ellipse cx="200" cy="155" rx="118" ry="102" fill="#EAE4DD"/>
+  <!-- High Collar -->
+  <path d="M162 58 C176 50, 224 50, 238 58 L244 82 L156 82 Z" fill="#D2C4B4" stroke="#6F6051" stroke-width="2.5"/>
+  <!-- Puffer Vest Body -->
+  <path d="M156 80 L132 92 C142 115, 142 138, 134 156 L132 232 C132 238, 140 242, 150 242 L250 242 C260 242, 268 238, 268 232 L266 156 C258 138, 258 115, 268 92 L244 80 L200 84 Z" fill="#DFD4C8" stroke="#6F6051" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Horizontal Quilted Baffles -->
+  <path d="M138 118 Q200 124 262 118" stroke="#8C7B6B" stroke-width="2"/>
+  <path d="M135 156 Q200 164 265 156" stroke="#8C7B6B" stroke-width="2"/>
+  <path d="M134 196 Q200 204 266 196" stroke="#8C7B6B" stroke-width="2"/>
+  <!-- Center Placket & Zipper -->
+  <line x1="200" y1="78" x2="200" y2="242" stroke="#5A4E42" stroke-width="3"/>
+  <rect x="195" y="92" width="10" height="14" rx="2" fill="#0F4054"/>
+  <!-- Side Pockets -->
+  <path d="M148 186 L166 218" stroke="#6F6051" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M252 186 L234 218" stroke="#6F6051" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

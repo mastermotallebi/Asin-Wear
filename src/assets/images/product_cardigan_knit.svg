@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#FAF8F6"/>
+  <ellipse cx="200" cy="160" rx="120" ry="105" fill="#EDE7E0"/>
+  <!-- Cropped Knit Cardigan Illustration -->
+  <path d="M142 74 C156 64, 178 62, 186 76 L200 105 L214 76 C222 62, 244 64, 258 74 L305 112 L286 196 L256 188 L260 132 L254 228 L146 228 L140 132 L144 188 L114 196 L95 112 Z" fill="#0F4054" stroke="#092936" stroke-width="3" stroke-linejoin="round"/>
+  <!-- V-Neck Placket & Ribbing -->
+  <path d="M186 76 L200 118 L200 228" stroke="#D8CEC4" stroke-width="3"/>
+  <path d="M214 76 L200 118" stroke="#D8CEC4" stroke-width="3"/>
+  <rect x="146" y="216" width="108" height="12" rx="3" fill="#0B3141"/>
+  <!-- Knit Rib Lines -->
+  <path d="M164 110 V212 M180 120 V212 M220 120 V212 M236 110 V212" stroke="#18556E" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Wooden Buttons -->
+  <circle cx="200" cy="134" r="4.5" fill="#D8C2A8" stroke="#8C6D4E" stroke-width="1.5"/>
+  <circle cx="200" cy="162" r="4.5" fill="#D8C2A8" stroke="#8C6D4E" stroke-width="1.5"/>
+  <circle cx="200" cy="190" r="4.5" fill="#D8C2A8" stroke="#8C6D4E" stroke-width="1.5"/>
+  <!-- Cuffs -->
+  <path d="M114 186 L144 180 L144 190 L114 196 Z" fill="#0B3141"/>
+  <path d="M286 186 L256 180 L256 190 L286 196 Z" fill="#0B3141"/>
+</svg>
